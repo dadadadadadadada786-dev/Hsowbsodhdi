@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SiteForge</string>
+    <string name="tagline">Prompt to live website in seconds</string>
+    <string name="auth_headline">Turn any idea into a live website</string>
+    <string name="auth_subhead">Describe what you want, preview it interactively, refine with follow-up prompts, and export clean HTML.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign out</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_library">Saved Sites</string>
+    <string name="prompt_label">Describe your website</string>
+    <string name="prompt_placeholder">e.g. A minimalist artisan coffee roastery landing page with hero, tasting notes grid, and subscription tiers...</string>
+    <string name="generate_website">Forge Website</string>
+    <string name="generating_status">Forging HTML &amp; CSS…</string>
+    <string name="refine_placeholder">Ask AI to refine this site (e.g. Add a dark pricing table)…</string>
+    <string name="refine_button">Refine</string>
+    <string name="preview_tab">Preview</string>
+    <string name="code_tab">HTML Code</string>
+    <string name="save_site">Save Site</string>
+    <string name="update_site">Save Changes</string>
+    <string name="copy_html">Copy HTML</string>
+    <string name="share_html">Share HTML</string>
+    <string name="delete_site">Delete</string>
+    <string name="empty_library_title">No saved websites yet</string>
+    <string name="empty_library_subtitle">Generate a website in the Studio tab and save it here to preview, refine, or export anytime.</string>
+    <string name="retry">Retry</string>
+</resources>

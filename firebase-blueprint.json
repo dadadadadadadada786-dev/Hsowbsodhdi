@@ -1,0 +1,68 @@
+{
+  "entities": {
+    "WebsiteProject": {
+      "title": "WebsiteProject",
+      "description": "A generated responsive HTML/CSS/JS website saved by an authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the website owner."
+        },
+        "title": {
+          "type": "string",
+          "description": "Short descriptive title of the generated website (1-120 chars)."
+        },
+        "prompt": {
+          "type": "string",
+          "description": "Latest natural-language prompt used to generate or refine the website (1-2000 chars)."
+        },
+        "stylePreset": {
+          "type": "string",
+          "description": "Visual style or category tag (e.g. SaaS Landing, Portfolio)."
+        },
+        "summary": {
+          "type": "string",
+          "description": "Brief summary of the website sections and design choices."
+        },
+        "htmlContent": {
+          "type": "string",
+          "description": "Complete self-contained HTML5 document with inline CSS and JS."
+        },
+        "revisionCount": {
+          "type": "integer",
+          "description": "Number of AI generation or refinement iterations (1-1000)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "prompt",
+        "stylePreset",
+        "summary",
+        "htmlContent",
+        "revisionCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/websites/{siteId}": {
+      "schema": {
+        "$ref": "#/entities/WebsiteProject"
+      },
+      "description": "User-scoped collection of AI-generated website projects."
+    }
+  }
+}
